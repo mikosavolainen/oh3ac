@@ -23,127 +23,26 @@ if ($viewFolder) {
 }
 ?>
 
-<!DOCTYPE html>
-<html lang="fi">
 <head>
-    <meta charset="UTF-8">
-    <title>Valokuvia - OH3AC</title>
-    <style>
-        body {
-            font-family: Verdana, Geneva, sans-serif;
-            background: #f5f5f5;
-            margin: 0;
-            padding: 0;
-            color: #333;
-        }
-
-        header {
-            background: #1a457a;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        h1 {
-            margin-top: 0;
-            font-size: 2em;
-        }
-
-        .gallery-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            justify-content: center;
-        }
-
-        .folder-card {
-            width: 220px;
-            background: white;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-            transition: transform 0.2s;
-        }
-
-        .folder-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .folder-card img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        .folder-card a {
-            display: block;
-            text-decoration: none;
-            color: inherit;
-            padding: 10px;
-            text-align: center;
-        }
-
-        .image-gallery {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .image-gallery img {
-            width: 100%;
-            height: auto;
-            border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-top: 20px;
-            color: #0066cc;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        hr {
-            margin: 40px 0;
-            border: none;
-            border-top: 1px solid #ccc;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 0.9em;
-            color: #666;
-        }
-    </style>
+    <title>Valokuvat - OH3AC</title>
 </head>
 <body>
 
-<header>
-    <h1>OH3AC - Valokuvia</h1>
-</header>
+<?php include 'components/header.php';?>
 
-<div class="container">
+<div class="gallery-container">
 
 <?php if (!$validFolder): ?>
     <!-- Etusivu - listataan kansiot -->
     <h1>Kuvagalleriat</h1>
     <div class="gallery-grid">
         <?php foreach ($folders as $name => $path): 
-            $cover = file_exists($path . '/cover.jpg') ? $path . '/cover.jpg' : 'images/default_cover.jpg';
+            $cover = file_exists($path . '/cover.jpg') ? $path . '/cover.jpg' : (file_exists($path . '/cover.JPG') ? $path . '/cover.JPG' : 'images/default_cover.jpg');
         ?>
-            <div class="folder-card">
+            <div class="gallery-folder">
                 <a href="?folder=<?= urlencode($name) ?>">
-                    <img src="<?= htmlspecialchars($cover) ?>" alt="<?= htmlspecialchars($name) ?>">
-                    <h3><?= htmlspecialchars(ucfirst($name)) ?></h3>
+                    <img src="<?= htmlspecialchars($cover) ?>" alt="<?= htmlspecialchars($name) ?>" class="cover-image">
+                    <h2><?= htmlspecialchars(ucfirst(str_replace('_', ' ', $name))) ?></h2>
                 </a>
             </div>
         <?php endforeach; ?>
@@ -151,30 +50,27 @@ if ($viewFolder) {
 
 <?php else: ?>
     <!-- Yksittäisen kansion kuvat -->
-    <h1><?= htmlspecialchars(basename($validFolder)) ?></h1>
-    <a href="gallery.php" class="back-link">← Takaisin</a>
-    <div class="image-gallery">
-        <?php
-        $images = glob($validFolder . '/*.{jpg,jpeg,png,gif}', GLOB_BRACE);
-        if (empty($images)): ?>
-            <p>Ei kuvia tässä kansiossa.</p>
-        <?php else:
-            foreach ($images as $image):
-                $relativePath = str_replace($_SERVER['DOCUMENT_ROOT'], '', $image);
-        ?>
-            <img src="<?= htmlspecialchars($relativePath) ?>" alt="Kuva">
-        <?php endforeach; endif; ?>
+    <div class="image-gallery-page">
+        <h1><?= htmlspecialchars(ucfirst(str_replace('_', ' ', basename($validFolder)))) ?></h1>
+        <a href="galleria.php" class="back-link">← Takaisin</a>
+        <div class="image-gallery">
+            <?php
+            $images = glob($validFolder . '/*.{jpg,jpeg,png,gif,JPG,JPEG,PNG,GIF}', GLOB_BRACE);
+            if (empty($images)): ?>
+                <p>Ei kuvia tässä kansiossa.</p>
+            <?php else:
+                foreach ($images as $image):
+                    // Create a relative path for the image src
+                    $relativePath = $baseDir . basename($validFolder) . '/' . basename($image);
+            ?>
+                <img src="<?= htmlspecialchars($relativePath) ?>" alt="Kuva">
+            <?php endforeach; endif; ?>
+        </div>
     </div>
 <?php endif; ?>
 
 </div>
 
-<hr>
-
-<footer>
-    &copy; <?= date('Y') ?> OH3AC - Lahden radioamatöörikerho ry.<br>
-    Palaute: <a href="mailto:oh3ac@oh3ac.fi">oh3ac@oh3ac.fi</a>
-</footer>
+<?php include 'components/footer.php';?>
 
 </body>
-</html>
