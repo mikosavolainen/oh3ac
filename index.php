@@ -50,7 +50,7 @@
  <div class="index-card">
             <h3>Suljettu testaus</h3>
             <p>Jos ja kun löydät sivustolta bugeja ilmoita niistä joko githubiin "https://github.com/mikosavolainen/oh3ac/issues" tai sähköposti osoitteeseen bugit@oh3cyt.com. kuvailtuna millä laitteella ja millä sivulla </p>
-            <button onclick="avaaSivulta('https://github.com/mikosavolainen/oh3ac/issues')">Lue lisää</button>
+            <button>Lue lisää</button>
         </div>
     
     <div class="index-cards-container">
