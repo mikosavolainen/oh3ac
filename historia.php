@@ -82,6 +82,7 @@
             <li>2017 OH3CK, Yrjö Pullinen</li>
             <li>2017 OH3BFT, Mika Parviainen</li>
             <li>2018 OH3OQ, Jari-Pekka Leivo</li>
+            <li>2025 OH3CYT, Miko Savolainen</li>
         </ul>
 
         <h2>Nuoren amatöörin kunniamaininta</h2>

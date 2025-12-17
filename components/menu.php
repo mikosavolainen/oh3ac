@@ -24,7 +24,7 @@
 
     <a href="jasensivu.php">Jäsensivut</a>
     <a href="oh3r.php">OH3R</a>
-    <a href="galleria.php">Valokuvat</a>
+    <a href="galleriaa.php">Valokuvat(Tulossa...)</a>
 
     <button class="dropdown-btn" onclick="toggleDropdown(this)">RA-Kurssi</button>
     <div class="dropdown-container">
