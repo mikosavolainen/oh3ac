@@ -58,19 +58,15 @@ include 'components/header.php';
             <figcaption>Kuvassa on OH3R antenneja museon katolla. Yagissa myös WARC-bandit. Myös antennit huollettiin remontin aikana.</figcaption>
         </figure>
 
-        <figure>
-            <img src="images/oh3r/DSC_0804_700.jpg" alt="museo1">
-            <figcaption>Lähikuva tyylikkäästä aseman esittelytekstistä.</figcaption>
-        </figure>
 
         <figure>
             <img src="images/oh3r/DSC_0805_700.jpg" alt="museo1">
-            <figcaption>Näyttelyseinällä on harvinaisia yhteiskortteja eli QSL-kortteja.</figcaption>
+            <figcaption>Näyttelyseinällä on harvinaisia yhteyskortteja eli QSL-kortteja.</figcaption>
         </figure>
 
   <figure>
             <img src="images/oh3r/20250424_143430.jpg" alt="museo1">
-            <figcaption>Museolla asemalla on myös OH5QD saamia harvinaisia yhteiskortteja eli QSL-kortteja</figcaption>
+            <figcaption>Museolla asemalla on myös OH5QD saamia harvinaisia yhteyskortteja eli QSL-kortteja</figcaption>
         </figure>
 
         
