@@ -1715,3 +1715,66 @@ body {
         grid-template-columns: 1fr;
     }
 }
+/* ################################### MAANANTAI AKTIVITEETTI ################################### */
+.aktiviteetti-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.aktiviteetti-container h1 {
+    color: #0056b3;
+    font-family: OtsikkoFont, sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.stats-box {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #007BFF;
+}
+.stats-box h2 {
+    color: #007BFF;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+.participant-list {
+    width: 100%;
+    border-collapse: collapse;
+}
+.participant-list th, .participant-list td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.participant-list th {
+    background-color: #007BFF;
+    color: white;
+}
+.top-participant {
+    font-weight: bold;
+    color: #0056b3;
+}
+.rank {
+    width: 50px;
+    text-align: center;
+}
+.count {
+    text-align: right;
+    width: 100px;
+}
+/* ################################### MAANANTAI AKTIVITEETTI ################################### */
