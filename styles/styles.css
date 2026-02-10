@@ -1778,3 +1778,138 @@ body {
     width: 100px;
 }
 /* ################################### MAANANTAI AKTIVITEETTI ################################### */
+
+/* ################################### WELCOME HERO ################################### */
+.welcome-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/oh3ac/hf-masto.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.welcome-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-family: OtsikkoFont, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.welcome-content p {
+    font-size: 1.4rem;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.btn-more {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-more:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .welcome-hero {
+        min-height: 50vh;
+    }
+    .welcome-content h1 {
+        font-size: 2.2rem;
+    }
+    .welcome-content p {
+        font-size: 1.1rem;
+    }
+}
+/* ################################### WELCOME HERO ################################### */
+
+/* ################################### LAITTEISTO ENHANCEMENTS ################################### */
+.laitteisto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.equipment-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.equipment-img:hover {
+    transform: scale(1.02);
+}
+
+.station-hero {
+    text-align: center;
+    margin-bottom: 40px;
+    background: #f0f4f8;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.station-img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.station-hero p {
+    margin-top: 15px;
+    font-style: italic;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.equipment-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.equipment-gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.3s, transform 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.equipment-gallery img:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .laitteisto-grid {
+        grid-template-columns: 1fr;
+    }
+    .equipment-gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+/* ################################### LAITTEISTO ENHANCEMENTS ################################### */

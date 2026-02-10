@@ -44,6 +44,14 @@
 <body>
 <?php include 'components/header.php'; ?>
 
+<section class="welcome-hero">
+    <div class="welcome-content">
+        <h1>Tervetuloa OH3AC:n kotisivuille!</h1>
+        <p>Lahden Radioamatöörikerho ry, OH3AC, on yksi Suomen suurimmista ja aktiivisimmista radioamatöörikerhoista. Kerhomme sijaitsee historiallisella Radiomäellä Lahden keskustassa.</p>
+        <a href="historia.php" class="btn-more">Lue lisää kerhosta</a>
+    </div>
+</section>
+
 <div class="index-hero-container">
     <h2 class="index-h2">Uusimmat kerhokirjeet</h2>
 
