@@ -15,7 +15,7 @@
    
     <button class="dropdown-btn" onclick="toggleDropdown(this)">Esittely</button>
     <div class="dropdown-container">
-
+        <a href="about.php">Tietoa kerhosta</a>
         <a href="laitteisto.php">OH3AC Laitteisto</a>
         <a href="toistimet.php">Toistimet</a>
         <a href="aktiviteetti.php">Maanantai-aktiviteetti</a>

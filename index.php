@@ -48,7 +48,7 @@
     <div class="welcome-content">
         <h1>Tervetuloa OH3AC:n kotisivuille!</h1>
         <p>Lahden Radioamatöörikerho ry, OH3AC, on yksi Suomen suurimmista ja aktiivisimmista radioamatöörikerhoista. Kerhomme sijaitsee historiallisella Radiomäellä Lahden keskustassa.</p>
-        <a href="historia.php" class="btn-more">Lue lisää kerhosta</a>
+        <a href="about.php" class="btn-more">Lue lisää kerhosta</a>
     </div>
 </section>
 

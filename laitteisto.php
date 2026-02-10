@@ -1,7 +1,3 @@
-<?php
-include 'components/header.php';
-?>
-
 <!DOCTYPE html>
 <html lang="fi">
 <head>
@@ -11,6 +7,7 @@ include 'components/header.php';
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
+    <?php include 'components/header.php'; ?>
     <div class="laitteisto">
         <h1>OH3AC Laitteisto</h1>
 
