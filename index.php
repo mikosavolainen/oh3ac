@@ -102,7 +102,7 @@
 
 
     <div id="pdfmoduuli" class="index-moduuli-overlay">
-        <a href="#" class="index-MenucloseB" title="CLOSE MENU" onclick="suljemoduuli()">
+        <a href="javascript:void(0)" class="index-MenucloseB" title="close" onclick="suljemoduuli()">
             <i class="fa fa-close"></i>
         </a>
         <div class="index-moduuli-content">

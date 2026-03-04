@@ -8,7 +8,7 @@
 </head>
 <body>
     <?php include 'components/header.php'; ?>
-    <div class="laitteisto">
+    <div class="laitteisto content-container">
         <h1>OH3AC Laitteisto</h1>
 
         <div class="station-hero">

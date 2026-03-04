@@ -11,7 +11,7 @@
 </head>
 <body>
 
-<div class="kurssi">
+<div class="kurssi content-container">
     <h1>Radio OH3AC Syksyn 2024 Kurssi</h1>
 
     <section>

@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html lang="fi">
-<head>
-  <!-- Font Awesome for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css ">
-</head>
-<body>
-
   <footer class="footer">
 
     <!-- ************* Uusi Sine-aalto animaatio ************* -->
@@ -86,6 +78,3 @@
 
     animateSineWave();
   </script>
-
-</body>
-</html>

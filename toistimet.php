@@ -11,12 +11,12 @@ include 'components/header.php';
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-    <div class="toistimet">
+    <div class="toistimet content-container">
         <h1>Kerhon Toistinasemat ja DMR</h1>
 
         <section>
-            <h2>Toistinasetmat</h2>
-            <p>Kerhon kaksi puhetoistinasemaa sijaitsevat Lahden keskustan kupeessa, Radiomäellä, sen itäisessä radiomastossa. Antennien korkeus on n. 200 m asl (above sea level) ja 65 m agl (above ground level). Lokaattori KP20TX. Toistiminen kuuluvuusalue kattaa suurimman osan Päijät-Hämettä.</p>
+            <h2>Toistinasemat</h2>
+            <p>Kerhon kaksi puhetoistinasemaa sijaitsevat Lahden keskustan kupeessa, Radiomäellä, sen itäisessä radiomastossa. Antennien korkeus on n. 200 m asl (above sea level) ja 65 m agl (above ground level). Lokaattori KP20TX. Toistimien kuuluvuusalue kattaa suurimman osan Päijät-Hämettä.</p>
             
             <div class="toistin-info">
                 <h3>145.775 MHz (OH3RAC)</h3>

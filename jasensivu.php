@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-    <div class="jasensivu">
+    <div class="jasensivu content-container">
         <!-- Etusivun esittely -->
         <section class="introduction">
             <h1>Tervetuloa Lahden Radioamatöörikerhoon (OH3AC)</h1>

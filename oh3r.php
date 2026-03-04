@@ -13,7 +13,7 @@ include 'components/header.php';
 </head>
 <body>
 
-<div class="oh3r-container">
+<div class="oh3r-container content-container">
     <h1>MUSEOASEMA (radio- ja TV-museossa)</h1>
     <h2>OH3R - Arvi Hauvosen muistoasema</h2>
 
