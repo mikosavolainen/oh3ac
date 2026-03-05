@@ -8,7 +8,7 @@
     
 </head>
 <body>
-    <div class="kauppa"> 
+    <div class="kauppa content-container">
         <h1>Kerhokirppis</h1>
 
         <!-- Parannettu valintalaatikko -->

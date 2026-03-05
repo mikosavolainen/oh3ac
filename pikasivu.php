@@ -9,7 +9,7 @@
 </head>
 <body>
 
-<div class="pikasivu-container">
+<div class="pikasivu-container content-container">
 
     <aside class="pikasivu-aside">
 

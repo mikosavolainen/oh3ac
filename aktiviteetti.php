@@ -72,7 +72,7 @@
     $top_5 = array_slice($participants, 0, 5, true);
     ?>
 
-    <div class="aktiviteetti-container">
+    <div class="aktiviteetti-container content-container">
         <h1>Maanantai-illan aktiviteetti</h1>
         <p>Tervetuloa seuraamaan maanantai-illan 2m puherinkuloiden osallistujatilastoja. Rinkula pidetään joka maanantai klo 21:00 paikallista aikaa 2 metrin toistimella.</p>
 

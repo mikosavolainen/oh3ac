@@ -9,7 +9,7 @@
 <body>
     <?php include 'components/header.php'; ?>
 
-    <div class="about">
+    <div class="about content-container">
         <h1>Tietoa OH3AC:sta</h1>
 
         <div class="about-intro">
@@ -26,17 +26,17 @@
         </div>
 
         <div class="about-features">
-            <div class="feature-item">
+            <div class="feature-item index-card">
                 <i class="fa fa-graduation-cap"></i>
                 <h3>Koulutus</h3>
                 <p>Järjestämme säännöllisesti radioamatöörikursseja vasta-alkajille.</p>
             </div>
-            <div class="feature-item">
+            <div class="feature-item index-card">
                 <i class="fa fa-rss"></i>
                 <h3>Kerhoasema</h3>
                 <p>Jäsenten käytössä on huippuluokan radiolaitteisto ja antennit.</p>
             </div>
-            <div class="feature-item">
+            <div class="feature-item index-card">
                 <i class="fa fa-users"></i>
                 <h3>Yhteisö</h3>
                 <p>Maanantai-illat ovat kerhon sydän, jolloin kokoontumme harrastamaan.</p>

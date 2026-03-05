@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <div class="historia">
+    <div class="historia content-container">
         <h1>Kerhon historia</h1>
 
         <h2>Kerhon kunniapuheenjohtajat</h2>

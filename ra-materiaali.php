@@ -10,7 +10,7 @@
 </head>
 <body class="ra-body">
 
-    <main class="ra-main-container">
+    <main class="ra-main-container content-container">
 
         <!-- Johdanto -->
         <section class="ra-hero">
@@ -50,7 +50,7 @@
 
         <!-- Erot-taulukko -->
         <section class="ra-comparison-section">
-            <h2>Errot Perusluokan ja Yleisluokan välillä</h2>
+            <h2>Erot Perusluokan ja Yleisluokan välillä</h2>
             <table class="ra-comparison-table">
                 <thead>
                     <tr>

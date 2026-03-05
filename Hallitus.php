@@ -11,7 +11,7 @@ include 'components/header.php';
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-    <div class="hallitus">
+    <div class="hallitus content-container">
         <h1>Hallitus 2025-2026</h1>
 
         <!--Hallituksen tiedot -->
