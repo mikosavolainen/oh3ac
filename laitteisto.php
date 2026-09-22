@@ -12,8 +12,8 @@
         <h1>OH3AC Laitteisto</h1>
 
         <div class="station-hero">
-            <img src="images/oh3ac/20250522_110644.jpg" alt="OH3AC Kerhoasema" class="station-img">
-            <p>Näkymä kerhoaseman pääpöydältä.</p>
+            <img src="images/oh3ac/20250522_110907.webp" alt="OH3AC Kerhoasema" class="station-img">
+            <p>OH3AC Radiohuone.</p>
         </div>
 
         <!-- HF-laitteisto -->
@@ -30,7 +30,7 @@
                         <li>Yaesu FT-450</li>
                         <li>icom IC-706</li>
                     </ul>
-                    <img src="images/oh3ac/20250522_111036.jpg" alt="Icom IC-7300" class="equipment-img">
+                    <img src="images/oh3ac/20250522_110907.webp" alt="Icom IC-7300" class="equipment-img">
                 </div>
 
                 <div class="laitteisto-info">
@@ -43,11 +43,11 @@
                     <ul>
                         <li>6-elementtinen 15m yagi</li>
                         <li>5-elementtinen 20m yagi</li>
-                        <li>2-elementtinen kela-yagi</li>
+                        <li>2-elementtinen 40m yagi</li>
                         <li>3-elementtinen WARC 12/18m yagi</li>
                         <li>5-elementtinen 10m yagi</li>
                     </ul>
-                    <img src="images/oh3ac/hf-masto.jpg" alt="HF-Masto" class="equipment-img">
+                    <img src="images/oh3ac/20250522_110644.webp" alt="HF-Masto" class="equipment-img">
                 </div>
 
                 <div class="laitteisto-info">
@@ -56,7 +56,7 @@
                         <li>ACOM 2000A (1,5 kW, 160-6m)</li>
                         <li>Tokyo Hy-Power HL-700B (600W)</li>
                     </ul>
-                    <img src="images/oh3ac/20250522_111103.jpg" alt="Vahvistimet" class="equipment-img">
+                    <img src="images/oh3ac/20250522_111103.webp" alt="Vahvistimet" class="equipment-img">
                 </div>
             </div>
         </section>
@@ -75,28 +75,17 @@
                         <li>Kenwood TM-255E (2m)</li>
                         <li>Kenwood TM-733E (2m&70cm)</li>
                     </ul>
-                    <img src="images/oh3ac/20250522_111039.jpg" alt="Icom IC-910" class="equipment-img">
+                    <img src="images/oh3ac/20250522_111039.webp" alt="Icom IC-910" class="equipment-img">
                 </div>
 
                 <div class="laitteisto-info">
                     <h3>Antennit</h3>
                     <ul>
-                        <li>2m yagi</li>
-                        <li>70cm yagi</li>
+                        <li>4x 2m yagi</li>
+                        <li>4x 70cm yagi</li>
                     </ul>
-                    <img src="images/oh3ac/20250522_110907.jpg" alt="VHF/UHF Antennit" class="equipment-img">
+                    <img src="images/oh3ac/20250522_110907.webp" alt="VHF/UHF Antennit" class="equipment-img">
                 </div>
-            </div>
-        </section>
-
-        <section>
-            <h2>Kuvia kerhoaseman laitteistosta</h2>
-            <div class="equipment-gallery">
-                <img src="images/oh3ac/20250522_110644.jpg" alt="Kerhoasema 1">
-                <img src="images/oh3ac/20250522_110907.jpg" alt="Kerhoasema 2">
-                <img src="images/oh3ac/20250522_111036.jpg" alt="Kerhoasema 3">
-                <img src="images/oh3ac/20250522_111039.jpg" alt="Kerhoasema 4">
-                <img src="images/oh3ac/20250522_111103.jpg" alt="Kerhoasema 5">
             </div>
         </section>
     </div>

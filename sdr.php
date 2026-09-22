@@ -16,7 +16,7 @@ include 'components/header.php';
 <div class="sdr content-container">
     <section class="sdr__intro">
         <h5>QTH: KP20tx Lahti (Op. Miko / OH3CYT).</h5>
-        <p>OH3AC SDR-asema on testivaiheessa. Antennina toimii OH3AC:n 30m maston harusvaijeri.</p>
+        <p>OH3AC SDR-asema on testivaiheessa ja saattaa olla pois käytöstä välillä. Antennina toimii OH3AC:n 30m maston harusvaijeri.</p>
     </section>
 
     <section class="sdr__iframe">

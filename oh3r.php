@@ -22,7 +22,7 @@ include 'components/header.php';
     </section>
 
     <section>
-        <h2>Kuka oli Arvi Hauvonen, 3NB/OH3PP?</h2>
+        <h2>Kuka oli Arvi Hauvonen, OH3NB/OH3PP?</h2>
         <p>Arvi Hauvonen, OH3NB, OH3PP; (s. 11.3.1899 Eurajoki, k. 7.12.1973 Lahti) oli suomalaisen yleisradiotoiminnan pioneeri ja aloittaja sekä veteraaniradioamatööri aina 1920-luvulta asti. Vuonna 1926, hän siirtyi Lahden pitkäaaltoaseman päällikköksi ja toimi merkittävänä alan vaikuttajana. Hän on mm. Lahden Radioamatöörikerho ry:n, OH3AC; perustajajäsen vuodelta 1930. Arvi Hauvonen sai vuonna 1966 yhdessä mm. Veikko Kankkosen kanssa ensimmäisen Lahti-mitalin.</p>
         <p><a href="https://fi.wikipedia.org/wiki/Arvi_Hauvonen " target="_blank">Lue tästä Arvi Hauvosesta Wikipediassa</a></p>
         <p>Arvi Hauvonen on haudattu Radiomäen vanhalle hautausmaalle, vain muutaman metrin päähän elämäntyöstään.</p>

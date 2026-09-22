@@ -21,7 +21,7 @@
                 <p>Kerhoasema sijaitsee historiallisella ja upealla Radiomäellä Lahden keskustassa, vanhan radioaseman tiloissa. Radiomäki on tunnettu maamerkki kahdesta 150 metriä korkeasta mastostaan, jotka hallitsevat Lahden horisonttia.</p>
             </div>
             <div class="about-image">
-                <img src="images/oh3ac/20250522_111036.jpg" alt="OH3AC Kerhoasema" class="responsive-img">
+                <img src="images/oh3ac/20250522_111036.webp" alt="OH3AC Kerhoasema" class="responsive-img">
             </div>
         </div>
 

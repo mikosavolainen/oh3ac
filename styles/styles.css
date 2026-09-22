@@ -1340,6 +1340,7 @@ h3 {
     font-family: OtsikkoFont;
     font-size: 2rem;
     margin-bottom: 1rem;
+    color: #ffffff;
 }
 
 /* Moduulilohkot */
@@ -1872,7 +1873,7 @@ h3 {
 
 /* ################################### WELCOME HERO ################################### */
 .welcome-hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/oh3ac/hf-masto.jpg');
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/oh3ac/hf-masto.webp');
     background-size: cover;
     background-position: center;
     min-height: 60vh;

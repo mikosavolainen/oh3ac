@@ -58,7 +58,7 @@ include 'components/header.php';
 
         <section>
             <h2>Yhteystiedot</h2>
-            <p>Kerhon toistinasemien valvojana toimii Marko, OH3MN. Mikäli toistimella kuulee liikennettä, joka ei ole radioamatöörimääräysten mukaista, Markon tavoittaa puhelinnumerosta <a href="tel:+358504396548">050 439 6548</a>.</p>
+            <p>Kerhon toistinasemien valvojana toimii Saku, OH3BKL. Mikäli toistimella kuulee liikennettä, joka ei ole radioamatöörimääräysten mukaista, Sakun tavoittaa puhelinnumerosta <a href="tel:+358453187115">045 318 7115</a>.</p>
         </section>
     </div>
     <?php include 'components/footer.php'; ?>
