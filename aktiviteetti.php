@@ -39,8 +39,6 @@ function get_remote_data($url) {
     ]);
     return @file_get_contents($url, false, $context);
 }
-
-include 'components/header.php';
 ?>
 
 <!DOCTYPE html>
