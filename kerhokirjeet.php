@@ -1,5 +1,6 @@
 <?php
-$newsletter_root = __DIR__ . DIRECTORY_SEPARATOR . 'pdf/Kerhokirjeet';
+$newsletter_root = __DIR__ . DIRECTORY_SEPARATOR . 'pdf' . DIRECTORY_SEPARATOR . 'Kerhokirjeet';
+$newsletter_url_root = 'pdf/' . rawurlencode(basename($newsletter_root));
 $newsletter_catalog = [];
 $newsletter_folders = glob($newsletter_root . DIRECTORY_SEPARATOR . 'Kerhokirjeet*', GLOB_ONLYDIR);
 
@@ -32,7 +33,7 @@ foreach ($newsletter_folders as $folder_path) {
             'title' => $title,
             'file_name' => $file_name,
             'issue' => $issue_number,
-            'url' => 'pdf/' . rawurlencode($folder_name) . '/' . rawurlencode($file_name),
+            'url' => $newsletter_url_root . '/' . rawurlencode($folder_name) . '/' . rawurlencode($file_name),
         ];
     }
 }
