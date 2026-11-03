@@ -5,41 +5,83 @@ if (!function_exists('is_active')) {
         return $page === $current_page ? 'active-page' : '';
     }
 }
+
+$navigation_items = [
+    ['type' => 'link', 'href' => 'index.php', 'label' => 'Etusivu'],
+    ['type' => 'link', 'href' => 'kerhokirjeet.php', 'label' => 'Kerhokirjeet'],
+    ['type' => 'dropdown', 'label' => 'Esittely', 'children' => [
+        ['href' => 'about.php', 'label' => 'Tietoa kerhosta'],
+        ['href' => 'laitteisto.php', 'label' => 'OH3AC Laitteisto'],
+        ['href' => 'toistimet.php', 'label' => 'Toistimet'],
+        ['href' => 'aktiviteetti.php', 'label' => 'Maanantai-aktiviteetti'],
+        ['href' => 'Hallitus.php', 'label' => 'Hallitus'],
+        ['href' => 'historia.php', 'label' => 'Kerhon historia'],
+    ]],
+    ['type' => 'link', 'href' => 'jasensivu.php', 'label' => 'Jäsensivut'],
+    ['type' => 'link', 'href' => 'oh3r.php', 'label' => 'OH3R'],
+    ['type' => 'link', 'href' => 'galleria.php', 'label' => 'Valokuvat'],
+    ['type' => 'dropdown', 'label' => 'RA-Kurssi', 'children' => [
+        ['href' => 'ra-kurssit.php', 'label' => 'Tulevat kurssit'],
+        ['href' => 'ra-materiaali.php', 'label' => 'Materiaali'],
+    ]],
+    ['type' => 'link', 'href' => 'pikasivu.php', 'label' => 'Pikasivu'],
+    //['type' => 'link', 'href' => 'kauppa.php', 'label' => 'Myynnissä'],
+   // ['type' => 'link', 'href' => 'sdr.php', 'label' => 'Kerhon SDR'],
+    ['type' => 'link', 'href' => 'https://wiki.sral.fi/wiki/Etusivu', 'label' => 'Radio WIKI', 'target' => '_blank'],
+    ['type' => 'link', 'href' => 'https://vanhat.oh3ac.fi', 'label' => 'Arkisto(Vanha sivusto)', 'target' => '_blank'],
+];
+
+function navigation_link_attributes($item, $current_page) {
+    $attributes = 'href="' . htmlspecialchars($item['href'], ENT_QUOTES, 'UTF-8') . '"';
+    if (!empty($item['target'])) {
+        $attributes .= ' target="' . htmlspecialchars($item['target'], ENT_QUOTES, 'UTF-8') . '" rel="noopener noreferrer"';
+    }
+    if (isset($item['href']) && basename($item['href']) === $current_page) {
+        $attributes .= ' aria-current="page"';
+    }
+    return $attributes;
+}
 ?>
 <!-- Sidenav -->
 
 <div id="mySidenav" class="menu">
     <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
-
-
-    <a href="index.php" class="<?php echo is_active('index.php', $current_page); ?>">Etusivu</a>
-
-   
-    <button class="dropdown-btn <?php echo in_array($current_page, ['about.php', 'laitteisto.php', 'toistimet.php', 'aktiviteetti.php', 'Hallitus.php', 'historia.php']) ? 'active' : ''; ?>" onclick="toggleDropdown(this)">Esittely</button>
-    <div class="dropdown-container" style="<?php echo in_array($current_page, ['about.php', 'laitteisto.php', 'toistimet.php', 'aktiviteetti.php', 'Hallitus.php', 'historia.php']) ? 'display:block;' : ''; ?>">
-        <a href="about.php" class="<?php echo is_active('about.php', $current_page); ?>">Tietoa kerhosta</a>
-        <a href="laitteisto.php" class="<?php echo is_active('laitteisto.php', $current_page); ?>">OH3AC Laitteisto</a>
-        <a href="toistimet.php" class="<?php echo is_active('toistimet.php', $current_page); ?>">Toistimet</a>
-        <a href="aktiviteetti.php" class="<?php echo is_active('aktiviteetti.php', $current_page); ?>">Maanantai-aktiviteetti</a>
-        <a href="Hallitus.php" class="<?php echo is_active('Hallitus.php', $current_page); ?>">Hallitus</a>
-        <a href="historia.php" class="<?php echo is_active('historia.php', $current_page); ?>">Kerhon historia</a>
-    </div>
-
-    <a href="jasensivu.php" class="<?php echo is_active('jasensivu.php', $current_page); ?>">Jäsensivut</a>
-    <a href="oh3r.php" class="<?php echo is_active('oh3r.php', $current_page); ?>">OH3R</a>
-    <a href="galleria.php" class="<?php echo is_active('galleria.php', $current_page); ?>">Valokuvat</a>
-
-    <button class="dropdown-btn <?php echo in_array($current_page, ['ra-kurssit.php', 'ra-materiaali.php']) ? 'active' : ''; ?>" onclick="toggleDropdown(this)">RA-Kurssi</button>
-    <div class="dropdown-container" style="<?php echo in_array($current_page, ['ra-kurssit.php', 'ra-materiaali.php']) ? 'display:block;' : ''; ?>">
-        <a href="ra-kurssit.php" class="<?php echo is_active('ra-kurssit.php', $current_page); ?>">Tulevat kurssit</a>
-        <a href="ra-materiaali.php" class="<?php echo is_active('ra-materiaali.php', $current_page); ?>">Materiaali</a>
-    </div>
-    <a href="pikasivu.php" class="<?php echo is_active('pikasivu.php', $current_page); ?>">Pikasivu</a>
-    <a href="kauppa.php" class="<?php echo is_active('kauppa.php', $current_page); ?>">Myynnissä</a>
-    <a href="sdr.php" class="<?php echo is_active('sdr.php', $current_page); ?>">Kerhon SDR</a>
-    <a href="https://wiki.sral.fi/wiki/Etusivu" target="_blank">Radio WIKI</a>
-    <a href="https://vanhat.oh3ac.fi">Arkisto</a>
+    <?php foreach ($navigation_items as $item): ?>
+        <?php if ($item['type'] === 'dropdown'): ?>
+            <?php $child_pages = array_column($item['children'], 'href'); ?>
+            <button class="dropdown-btn <?php echo in_array($current_page, array_map('basename', $child_pages), true) ? 'active' : ''; ?>" onclick="toggleDropdown(this)"><?php echo htmlspecialchars($item['label'], ENT_QUOTES, 'UTF-8'); ?></button>
+            <div class="dropdown-container" style="<?php echo in_array($current_page, array_map('basename', $child_pages), true) ? 'display:block;' : ''; ?>">
+                <?php foreach ($item['children'] as $child): ?>
+                    <a class="<?php echo is_active(basename($child['href']), $current_page); ?>" <?php echo navigation_link_attributes($child, $current_page); ?>><?php echo htmlspecialchars($child['label'], ENT_QUOTES, 'UTF-8'); ?></a>
+                <?php endforeach; ?>
+            </div>
+        <?php else: ?>
+            <a class="<?php echo is_active(basename($item['href']), $current_page); ?>" <?php echo navigation_link_attributes($item, $current_page); ?>><?php echo htmlspecialchars($item['label'], ENT_QUOTES, 'UTF-8'); ?></a>
+        <?php endif; ?>
+    <?php endforeach; ?>
 </div>
+
+<nav class="desktop-nav" aria-label="Päänavigaatio">
+    <ul class="desktop-nav-list">
+        <?php foreach ($navigation_items as $item): ?>
+            <?php if ($item['type'] === 'dropdown'): ?>
+                <?php $child_pages = array_map('basename', array_column($item['children'], 'href')); ?>
+                <li class="desktop-nav-item desktop-nav-dropdown">
+                    <details <?php echo in_array($current_page, $child_pages, true) ? 'open' : ''; ?>>
+                        <summary class="desktop-nav-link <?php echo in_array($current_page, $child_pages, true) ? 'active-page' : ''; ?>"><?php echo htmlspecialchars($item['label'], ENT_QUOTES, 'UTF-8'); ?></summary>
+                        <ul class="desktop-nav-submenu">
+                            <?php foreach ($item['children'] as $child): ?>
+                                <li><a class="<?php echo is_active(basename($child['href']), $current_page); ?>" <?php echo navigation_link_attributes($child, $current_page); ?>><?php echo htmlspecialchars($child['label'], ENT_QUOTES, 'UTF-8'); ?></a></li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </details>
+                </li>
+            <?php else: ?>
+                <li class="desktop-nav-item"><a class="desktop-nav-link <?php echo is_active(basename($item['href']), $current_page); ?>" <?php echo navigation_link_attributes($item, $current_page); ?>><?php echo htmlspecialchars($item['label'], ENT_QUOTES, 'UTF-8'); ?></a></li>
+            <?php endif; ?>
+        <?php endforeach; ?>
+    </ul>
+</nav>
 
 <script>
 function openNav() {

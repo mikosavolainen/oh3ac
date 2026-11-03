@@ -54,6 +54,7 @@
 
 <div class="index-hero-container">
     <h2 class="index-h2">Uusimmat kerhokirjeet</h2>
+    <p class="newsletter-home-link"><a href="kerhokirjeet.php">Selaa kaikkia kerhokirjeitä vuosittain</a></p>
 
     <div class="index-cards-container">
 

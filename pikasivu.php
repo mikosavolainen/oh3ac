@@ -19,29 +19,41 @@
         <div class="pikasivu-links-grid">
             <div class="pikasivu-info-box">
                 <legend>OH3AC KESKUSTELUPALSTA</legend>
-                <a href="http://www.oh3ac.fi/palsta/index.php">Mene tästä!</a>
+                <a href="http://www.oh3ac.fi/palsta/index.php" target="_blank">Mene tästä!</a>
+            </div>
+            <div class="pikasivu-info-box">
+                <legend>BANDIJAKOTAULUKOT 2025</legend>
+                <a href="/pdf/Taulukot/OH3AC_Bandijako_2025.pdf" target="_blank">Taajuusjakosuositus (vaaka)</a>
+                <a href="/pdf/Taulukot/OH3AC_Bandijakotaulukot_2025.pdf" target="_blank">Taajuusjakosuositus (pysty)</a>
+            </div>
+
+            <div class="pikasivu-info-box">
+                <legend>SÄHKÖTYSMERKIT PAPERILLA</legend>
+                <a href="/pdf/Taulukot/Morsemerkit_vaaka.pdf" target="_blank">Morseaakkoset (vaaka)</a>
+                <a href="/pdf/Taulukot/Morsemerkit_pysty.pdf" target="_blank">Morseaakkoset (pysty)</a>
             </div>
 
             <div class="pikasivu-info-box">
                 <legend>KAIKKI MAIDEN PREFIKSIT</legend>
-                <a href="http://www.oh3ac.fi/Radioamatoorien_kansainv%C3%A4liset_prefiksit.pdf">Päivitetty PDF-tiedosto</a>
+                <a href="/pdf/Taulukot/Radioamatoorien_kansainväliset_prefiksit.pdf" target="_blank">Päivitetty PDF-tiedosto</a>
             </div>
 
             <div class="pikasivu-info-box">
                 <legend>VARAUTUMINEN SÄHKÖKATKOON</legend>
-                <a href="http://www.oh3ac.fi/Sahkokatkoon_varautumisen_muistilista.pdf">Muistilista varautumiseen</a>
+                <a href="/pdf/Taulukot/Sahkokatkoon_varautumisen_muistilista.pdf" target="_blank">Muistilista varautumiseen</a>
             </div>
+
 
             <div class="pikasivu-info-box">
                 <legend>HAE LUPAA ANTENNILLE</legend>
-                <a href="http://www.oh3ac.fi/OH3AC_antennihakemus.pdf">Antennihakemus (malli)</a><br>
-                <a href="http://www.oh3ac.fi/Antennihakemus.html">Neuvoja hakemiseen</a>
+                <a href="http://www.oh3ac.fi/OH3AC_antennihakemus.pdf" target="_blank">Antennihakemus (malli)</a><br>
+                <a href="http://www.oh3ac.fi/Antennihakemus.html "target="_blank ">Neuvoja hakemiseen</a>
             </div>
 
             <div class="pikasivu-info-box">
                 <legend>SUUNTAKARTAT</legend>
-                <a href="http://www.oh3ac.fi/Suuntakartta KP20TX.pdf">Maailmansuuntakartta</a><br>
-                <a href="http://ns6t.net/azimuth/azimuth.html">Luo oma suuntakartta</a>
+                <a href="/pdf/Taulukot/Maailmansuuntakartta.pdf" target="_blank">Maailmansuuntakartta</a><br>
+                <a href="http://ns6t.net/azimuth/azimuth.html" target="_blank">Luo oma suuntakartta</a>
             </div>
 
             <div class="pikasivu-info-box">

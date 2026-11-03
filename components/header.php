@@ -1,6 +1,3 @@
-<?php
-include 'components/menu.php';
-?>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="icon" href="images/Logot/oh3ac5.ico">
   <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -31,3 +28,5 @@ include 'components/menu.php';
     <!-- Oikea: Placeholder -->
     <div class="header_right-placeholder"></div>
 </header>
+
+<?php include 'components/menu.php'; ?>
