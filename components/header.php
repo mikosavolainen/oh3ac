@@ -12,9 +12,9 @@
 
 <header class="header">
     <!-- Vasen: Hamburger-nappi -->
-    <a href="javascript:void(0)" class="header-reorderB" title="MENU" onclick="openNav()">
-        <i class="fa fa-reorder"></i>
-    </a>
+    <button type="button" class="header-reorderB" aria-label="Avaa navigointivalikko" aria-expanded="false" aria-controls="mySidenav" onclick="openNav()">
+        <i class="fa fa-reorder" aria-hidden="true"></i>
+    </button>
 
     <!-- Keskitetty logo ja teksti -->
     <div class="header_center-container">

@@ -76,5 +76,12 @@
       return 'M' + points.join(' L');
     }
 
-    animateSineWave();
+    if (sineWave) {
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion) {
+        sineWave.setAttribute('d', generatePath(0));
+      } else {
+        animateSineWave();
+      }
+    }
   </script>
