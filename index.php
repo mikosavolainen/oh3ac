@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OH3AC</title>
+    <link rel="icon" type="image/x-icon" href="./images/Logot/oh3ac5.ico">
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/x-icon" href="./images/Logot/oh3ac5.ico">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css ">
 
     
@@ -47,6 +49,7 @@
 <section class="welcome-hero">
     <div class="welcome-content">
         <h1>Tervetuloa OH3AC:n kotisivuille!</h1>
+        <p class="welcome-content-red">Sivut ovat kehitysvaiheessa ja palaute on tervetullutta! palautteet: palaute@oh3bkl.com</p>
         <p>Lahden Radioamatöörikerho ry, OH3AC, on yksi Suomen suurimmista ja aktiivisimmista radioamatöörikerhoista. Kerhomme sijaitsee historiallisella Radiomäellä Lahden keskustassa.</p>
         <a href="about.php" class="btn-more">Lue lisää kerhosta</a>
     </div>

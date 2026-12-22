@@ -116,6 +116,7 @@ foreach ($material_groups as $group_files) {
     <meta name="description" content="Radio OH3AC:n radioamatööritutkintojen opetusmonisteet ja täydentävät opiskelumateriaalit.">
     <title>Radioamatöörin opiskelumateriaalit – OH3AC</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/x-icon" href="./images/Logot/oh3ac5.ico">
 </head>
 <body class="ra-material-page">
     <a class="ra-material-skip-link" href="#ra-material-main">Siirry opiskelumateriaaleihin</a>

@@ -9,6 +9,7 @@ include 'components/header.php';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hallitus</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/x-icon" href="./images/Logot/oh3ac5.ico">
 </head>
 <body>
     <div class="hallitus content-container">

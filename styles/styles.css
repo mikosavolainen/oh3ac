@@ -470,7 +470,7 @@ h3 {
 /* ################################### FOOTER ################################### */
 
 .footer {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url("/images/alaT-BG.jpg");
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url("../images/alaT-BG.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -621,7 +621,7 @@ h3 {
     display: flex;
     justify-content: space-between; 
     align-items: center;
-    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url("/images/ylaT-BG.jpg");
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url("../images/ylaT-BG.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -2785,8 +2785,10 @@ h3 {
 /* ################################### MAANANTAI AKTIVITEETTI ################################### */
 
 /* ################################### WELCOME HERO ################################### */
+
+
 .welcome-hero {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/oh3ac/hf-masto.webp');
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.897)), url('../images/oh3ac/oh3ac_ilmakuva.jpg');
     background-size: cover;
     background-position: center;
     min-height: 60vh;
@@ -2796,7 +2798,17 @@ h3 {
     color: white;
     text-align: center;
     padding: 40px 20px;
+
+}    
+
+.welcome-content-red {
+    background-color: rgba(255, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 0 auto;
 }
+
 
 .welcome-content h1 {
     font-size: 3.5rem;

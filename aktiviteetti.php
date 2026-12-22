@@ -146,6 +146,7 @@ $top_participants = array_slice($participants, 0, 10, true);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maanantai-illan aktiviteetti - OH3AC</title>
+    <link rel="icon" type="image/x-icon" href="./images/Logot/oh3ac5.ico">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
