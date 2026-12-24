@@ -108,11 +108,6 @@
         <!-- Pääsisältöalue -->
         <main id="main-content" class="wiki-main">
             <!-- REPLACE: Poista tämä pohjainfopalkki tuotantosivulta -->
-            <div class="tpl-banner-notice" role="note">
-                <span><i class="fa fa-book" aria-hidden="true"></i> <strong>Pohja:</strong> Wiki / Asemaohje (<code>template-wiki.php</code>) – pelkkä Lorem ipsum -runko</span>
-                <a href="templates/index.php"><i class="fa fa-arrow-left" aria-hidden="true"></i> Sivupohjat</a>
-            </div>
-
             <article class="wiki-article">
                 <!-- Murupolku ja otsikko -->
                 <nav class="tpl-breadcrumb" aria-label="Murupolku">
